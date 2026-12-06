@@ -1,0 +1,68 @@
+{
+  "n_orders": 80367,
+  "n_customers_modelled": 2879,
+  "revenue_total": 4689505.109999999,
+  "aov": 58.35112807495613,
+  "return_rate_pct": 1.2289994715302273,
+  "churn_rate_pct": 24.904480722473078,
+  "revenue_by_category": {
+    "Beauty": 312782.0,
+    "Books": 234042.0,
+    "Electronics": 1781808.0,
+    "Fashion": 552781.0,
+    "Grocery": 364337.0,
+    "Home": 695891.0,
+    "Sports": 747865.0
+  },
+  "churn_by_channel_pct": {
+    "email": 25.5,
+    "organic": 23.0,
+    "paid_search": 24.9,
+    "referral": 21.8,
+    "social": 30.1
+  },
+  "mannwhitney_tests": {
+    "recency_days": {
+      "churn_median": 112.0,
+      "retained_median": 14.0,
+      "mannwhitney_p": 1.1652959478105057e-167
+    },
+    "orders_last_90": {
+      "churn_median": 0.0,
+      "retained_median": 4.0,
+      "mannwhitney_p": 1.497952333848279e-188
+    },
+    "frequency": {
+      "churn_median": 8.0,
+      "retained_median": 19.0,
+      "mannwhitney_p": 5.275004408141515e-58
+    },
+    "avg_order_value": {
+      "churn_median": 51.306666666666665,
+      "retained_median": 51.63705327342747,
+      "mannwhitney_p": 0.6649325278603073
+    },
+    "order_trend": {
+      "churn_median": 1.0,
+      "retained_median": 1.0,
+      "mannwhitney_p": 7.856614568669324e-14
+    }
+  },
+  "chi_square_tests": {
+    "acquisition_channel": {
+      "chi2_p": 0.015917289389169885
+    },
+    "loyalty_member": {
+      "chi2_p": 9.999599137389796e-11
+    },
+    "country": {
+      "chi2_p": 0.23043075968985388
+    }
+  },
+  "missing_after_features": {
+    "avg_gap_days": 123,
+    "std_gap_days": 232,
+    "recency_vs_gap": 126,
+    "age": 155
+  }
+}

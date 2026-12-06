@@ -1,0 +1,409 @@
+{
+  "validation": {
+    "raw": {
+      "checks": [
+        {
+          "table": "customers",
+          "name": "customer_id_unique",
+          "failed": 30,
+          "total": 3030,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.9901
+        },
+        {
+          "table": "customers",
+          "name": "country_canonical",
+          "failed": 679,
+          "total": 3030,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.77591
+        },
+        {
+          "table": "customers",
+          "name": "gender_canonical",
+          "failed": 515,
+          "total": 3030,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.83003
+        },
+        {
+          "table": "customers",
+          "name": "age_plausible_16_90",
+          "failed": 14,
+          "total": 3030,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.99538
+        },
+        {
+          "table": "customers",
+          "name": "age_complete",
+          "failed": 146,
+          "total": 3030,
+          "severity": "warn",
+          "passed": false,
+          "pass_rate": 0.95182
+        },
+        {
+          "table": "customers",
+          "name": "email_valid",
+          "failed": 157,
+          "total": 3030,
+          "severity": "warn",
+          "passed": false,
+          "pass_rate": 0.94818
+        },
+        {
+          "table": "transactions",
+          "name": "order_id_unique",
+          "failed": 1645,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.98039
+        },
+        {
+          "table": "transactions",
+          "name": "order_id_not_null",
+          "failed": 0,
+          "total": 83893,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "customer_id_not_null",
+          "failed": 0,
+          "total": 83893,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "customer_fk_valid",
+          "failed": 254,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.99697
+        },
+        {
+          "table": "transactions",
+          "name": "order_date_parseable",
+          "failed": 650,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.99225
+        },
+        {
+          "table": "transactions",
+          "name": "order_date_in_range",
+          "failed": 0,
+          "total": 83893,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "order_date_iso_format",
+          "failed": 6997,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.9166
+        },
+        {
+          "table": "transactions",
+          "name": "quantity_positive",
+          "failed": 1033,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.98769
+        },
+        {
+          "table": "transactions",
+          "name": "unit_price_not_null",
+          "failed": 2534,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.96979
+        },
+        {
+          "table": "transactions",
+          "name": "unit_price_positive",
+          "failed": 0,
+          "total": 83893,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "unit_price_no_extreme_outlier",
+          "failed": 331,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.99605
+        },
+        {
+          "table": "transactions",
+          "name": "discount_in_range_0_50pct",
+          "failed": 0,
+          "total": 83893,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "category_canonical",
+          "failed": 14480,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.8274
+        },
+        {
+          "table": "transactions",
+          "name": "payment_method_not_null",
+          "failed": 1714,
+          "total": 83893,
+          "severity": "error",
+          "passed": false,
+          "pass_rate": 0.97957
+        }
+      ],
+      "n_checks": 20,
+      "n_passed": 5,
+      "pass_rate": 0.25,
+      "n_error_checks_failed": 13,
+      "n_warn_checks_failed": 2,
+      "total_failed_cells": 31179
+    },
+    "clean": {
+      "checks": [
+        {
+          "table": "customers",
+          "name": "customer_id_unique",
+          "failed": 0,
+          "total": 3000,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "customers",
+          "name": "country_canonical",
+          "failed": 0,
+          "total": 3000,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "customers",
+          "name": "gender_canonical",
+          "failed": 0,
+          "total": 3000,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "customers",
+          "name": "age_plausible_16_90",
+          "failed": 0,
+          "total": 3000,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "customers",
+          "name": "age_complete",
+          "failed": 158,
+          "total": 3000,
+          "severity": "warn",
+          "passed": false,
+          "pass_rate": 0.94733
+        },
+        {
+          "table": "customers",
+          "name": "email_valid",
+          "failed": 157,
+          "total": 3000,
+          "severity": "warn",
+          "passed": false,
+          "pass_rate": 0.94767
+        },
+        {
+          "table": "transactions",
+          "name": "order_id_unique",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "order_id_not_null",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "customer_id_not_null",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "customer_fk_valid",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "order_date_parseable",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "order_date_in_range",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "order_date_iso_format",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "quantity_positive",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "unit_price_not_null",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "unit_price_positive",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "unit_price_no_extreme_outlier",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "discount_in_range_0_50pct",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "category_canonical",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        },
+        {
+          "table": "transactions",
+          "name": "payment_method_not_null",
+          "failed": 0,
+          "total": 81367,
+          "severity": "error",
+          "passed": true,
+          "pass_rate": 1.0
+        }
+      ],
+      "n_checks": 20,
+      "n_passed": 18,
+      "pass_rate": 0.9,
+      "n_error_checks_failed": 0,
+      "n_warn_checks_failed": 2,
+      "total_failed_cells": 315
+    }
+  },
+  "cleaning": {
+    "customers": {
+      "rows_in": 3030,
+      "duplicate_customers_removed": 30,
+      "country_values_standardised": 671,
+      "gender_values_standardised": 508,
+      "invalid_ages_nulled": 14,
+      "missing_age_remaining": 158,
+      "invalid_or_missing_emails_flagged": 157,
+      "rows_out": 3000
+    },
+    "transactions": {
+      "rows_in": 83893,
+      "exact_duplicates_removed": 1645,
+      "unparseable_dates_dropped": 633,
+      "orphan_customer_rows_dropped": 248,
+      "category_values_standardised": 14069,
+      "missing_payment_filled": 1666,
+      "returns_flagged": 1000,
+      "price_outliers_repaired": 477,
+      "missing_prices_imputed": 2941,
+      "rows_out": 81367,
+      "rows_removed_total": 2526
+    }
+  }
+}
